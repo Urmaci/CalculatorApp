@@ -1,24 +1,15 @@
-# calculator-app
+Vue + PHP Calculator App
 
-## Project setup
-```
-npm install
-```
+This project is a simple **Calculator Application** built with a **Vue.js frontend** and a **PHP backend**.  
+The frontend provides a calculator interface, while the backend (`sendCalculate.php`) processes calculation requests.
 
-### Compiles and hot-reloads for development
-```
+
+
+1# Start the Vue.js frontend
+
 npm run serve
-```
 
-### Compiles and minifies for production
-```
-npm run build
-```
 
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+2. Start the PHP backend
+   
+php -S localhost:8000 sendCalculate.php
