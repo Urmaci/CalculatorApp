@@ -10,6 +10,6 @@ The frontend provides a calculator interface, while the backend (`sendCalculate.
 npm run serve
 
 
-2. Start the PHP backend
+2# Start the PHP backend
    
 php -S localhost:8000 sendCalculate.php
